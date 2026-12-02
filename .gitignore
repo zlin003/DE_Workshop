@@ -221,3 +221,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# =========================
+# Data Engineering
+# =========================
+
+# Raw data
+*.csv
+*.csv.gz
+*.parquet
+
+# Local database storage
+ny_taxi_postgres_data/
+pgadmin_data/
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+
+# Google Cloud credentials
+application_default_credentials.json
+service-account*.json
+credentials.json
+keys/
+secrets/
